@@ -7,7 +7,9 @@ inputs:
     required: true
 outputs:
   url:
-    description: 'An URL to the Homey Developer Tools, where the release can be managed.'
+    description: 'The app page in Homey Developer Tools.'
+  build_url:
+    description: 'The uploaded build in Homey Developer Tools.'
 
 runs:
   using: 'docker'
